@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UnderwritePro.Api/UnderwritePro.Api.csproj" />
+    <Project Path="src/UnderwritePro.SharedKernel/UnderwritePro.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/UnderwritePro.Modules/" />
+  <Folder Name="/src/UnderwritePro.Modules/Core/">
+    <Project Path="src/UnderwritePro.Modules/Core/UnderwritePro.Modules.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/UnderwritePro.Modules/PolicyManagement/">
+    <Project Path="src/UnderwritePro.Modules/PolicyManagement/UnderwritePro.Modules.PolicyManagement.csproj" />
+  </Folder>
+  <Folder Name="/src/UnderwritePro.Modules/Submission/">
+    <Project Path="src/UnderwritePro.Modules/Submission/UnderwritePro.Modules.Submission.csproj" />
+  </Folder>
+  <Folder Name="/src/UnderwritePro.Modules/Support/">
+    <Project Path="src/UnderwritePro.Modules/Support/UnderwritePro.Modules.Support.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/Core.Tests/">
+    <Project Path="tests/Core.Tests/UnderwritePro.Modules.Core.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/PolicyManagement.Tests/">
+    <Project Path="tests/PolicyManagement.Tests/UnderwritePro.Modules.PolicyManagement.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Submission.Tests/">
+    <Project Path="tests/Submission.Tests/UnderwritePro.Modules.Submission.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Support.Tests/">
+    <Project Path="tests/Support.Tests/UnderwritePro.Modules.Support.Tests.csproj" />
+  </Folder>
+</Solution>

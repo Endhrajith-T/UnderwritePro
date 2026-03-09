@@ -1,0 +1,6 @@
+@UnderwritePro.Api_HostAddress = http://localhost:5074
+
+GET {{UnderwritePro.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
